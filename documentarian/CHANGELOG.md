@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.47
+
+- Select GPT-6.2 Sol or Astra, with Sol as the default wherever Documentarian
+  chooses a GPT model. Saved conversations keep their recorded models. Use
+  `pin:` in add-on options to retain a deliberate override of an earlier default.
+- See whether a tool is waiting, executing, interrupted, or finished, and
+  whether the conversation is waiting to reconnect or actively reconnecting.
+  Connection details explain the outage and the latest attempt.
+- Retry recoverable conversation errors without repeating completed effects,
+  and download a complete point-in-time transcript ZIP that can resume after
+  a connection interruption.
+- Bookmark and reload Documentarian pages inside the Home Assistant panel, and
+  return to them with browser Back and Forward. This release requires Home
+  Assistant Core 2026.2.0 or later.
+- Keep saves and realtime updates responsive during history cleanup, and
+  preserve exact saved results through resource waits and interrupted recovery.
+
 ## 0.2.46
 
 - Continue long tool-using conversations after compaction without replaying

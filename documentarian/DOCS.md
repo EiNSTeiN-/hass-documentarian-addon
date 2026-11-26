@@ -2,9 +2,21 @@
 
 ## Configuration
 
+Home Assistant Core 2026.2.0 or later is required. Library, saved-resource and
+conversation addresses support bookmarking, reload, and browser Back/Forward
+inside the Home Assistant panel. URL-backed workspaces retain their selection.
+Modal-only interactions and unsent drafts remain transient.
+
 Set `openai_api_key` in the add-on configuration before starting the add-on.
 Model, reasoning, search, discovery, attachment, and logging options are also
 configurable from the Home Assistant add-on UI.
+
+Leave model options at `default` to use the app's GPT-6.2 Sol default and
+standard picker suggestions. A saved value matching a prior shipped model
+follows the app default because Home Assistant does not record whether you
+selected that value. To deliberately keep one of those model choices, use
+`pin:` before the model ID in the individual setting (`pin:gpt-6.1-sol`, for
+example). Other explicit model choices stay in effect.
 
 Resource and archive options control local admission and failure boundaries.
 `durable_json_max_bytes` may be left unset to derive the reviewed whole-record
