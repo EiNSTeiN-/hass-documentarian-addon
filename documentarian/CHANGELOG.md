@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.48
+
+- Add a Library cover during initial preparation of a new set, using the
+  existing cover-selection rules.
+- Save an inspected link with its evidence intact, whether the saved address
+  is the original URL or the redirect destination.
+- Keep tool status visible until the saved result arrives, and distinguish it
+  from waiting for the assistant. The Library conversation has one title bar
+  with connection status.
+- Reuse the page count when previewing the same PDF and avoid reading older
+  transcript attachments when settling tools in a recent turn.
+
 ## 0.2.47
 
 - Select GPT-6.2 Sol or Astra, with Sol as the default wherever Documentarian
