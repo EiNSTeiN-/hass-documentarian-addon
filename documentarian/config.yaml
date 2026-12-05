@@ -1,5 +1,5 @@
 name: Documentarian
-version: 0.2.48
+version: 0.2.49
 slug: documentarian
 description: Find, organize, search, and answer questions from appliance and machine manuals.
 url: https://github.com/EiNSTeiN-/hass-documentarian-addon
@@ -100,7 +100,7 @@ schema:
   openai_methodology_reasoning_effort: list(minimal|low|medium|high|xhigh)
   openai_subagent_reasoning_efforts: str
   openai_subagent_reasoning_effort: list(low|medium|high)
-  openai_default_context_window_tokens: int(1,)
+  openai_default_context_window_tokens: int(1,)?
   openai_compaction_threshold_ratio: float
   openai_prompt_cache_key_enabled: bool
   openai_prompt_cache_retention: list(|in_memory|24h)

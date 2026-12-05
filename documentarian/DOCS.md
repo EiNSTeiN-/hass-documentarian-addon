@@ -18,6 +18,10 @@ selected that value. To deliberately keep one of those model choices, use
 `pin:` before the model ID in the individual setting (`pin:gpt-6.1-sol`, for
 example). Other explicit model choices stay in effect.
 
+Leave `openai_default_context_window_tokens` unset to use the catalog's context
+window for the configured default model. Set a positive token count only to
+override that model's capacity.
+
 Resource and archive options control local admission and failure boundaries.
 `durable_json_max_bytes` may be left unset to derive the reviewed whole-record
 JSON boundary from available memory. `durable_record_decode_concurrency` may be

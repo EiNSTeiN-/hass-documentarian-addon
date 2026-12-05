@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.2.49
+
+- Continue a tool-using turn over one OpenAI WebSocket until the assistant
+  hands control back, and preserve reusable guidance across model calls.
+- Open and reconnect to long conversations faster, and keep conversation
+  subscriptions and source viewers responsive while ingestion is busy.
+- Reduce repeated work during Library startup, source browsing, and retries
+  of candidate downloads.
+- Keep the original documentation set available after an interrupted
+  replacement import.
+- Make newly published package templates visible to overlapping searches and
+  let ranked package search prepare the metadata it needs.
+- Let fresh Home Assistant installs save options without a manual model
+  context-window override.
+- Refresh the frontend's React, Socket.IO, and build-tool dependencies.
+
 ## 0.2.48
 
 - Add a Library cover during initial preparation of a new set, using the
