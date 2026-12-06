@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.50
+
+- Keep OpenAI WebSocket turns running when local processing is slow and recover
+  eligible disconnects automatically, without resending the user's message or
+  rerunning completed tools.
+- Request detailed reasoning summaries for conversations and keep summaries
+  supplied by OpenAI visible through reconnect and reload.
+- Keep the same message bubble while sending, queuing, and confirming a message,
+  with delivery status and recovery in predictable places.
+- Align highlights and image overlays on rotated PDF pages, stop obsolete reads
+  when a browser disconnects, and show when a conversation audit is waiting for
+  resources.
+
 ## 0.2.49
 
 - Continue a tool-using turn over one OpenAI WebSocket until the assistant
