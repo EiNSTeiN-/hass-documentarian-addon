@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.51
+
+- Wake open tabs when Library or conversation changes are saved, and avoid
+  repeated database work when no changes are waiting.
+- Batch streaming text and reasoning updates without dropping content, and keep
+  receiving OpenAI responses while local conversation data is being saved.
+- Reduce disk writes during downloads, uploads, and other temporary work while
+  retaining recovery records for files that must survive a restart.
+- Reduce routine log noise from search and indexing maintenance while keeping
+  progress, new failures, and recovery visible.
+
 ## 0.2.50
 
 - Keep OpenAI WebSocket turns running when local processing is slow and recover
